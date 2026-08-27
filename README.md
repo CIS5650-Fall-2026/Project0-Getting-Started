@@ -3,9 +3,9 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Luke (Hyuk Che) Kwon
+  * [LinkedIn](https://www.linkedin.com/in/hyukchekwon/), [personal website](https://lukekwon98.github.io/)
+* Tested on: Windows 11, AMD Ryzen 5 5600X 6-Core Processor @ ~3.7GHz 16GB, GeForce RTX 3060 (Compute Capability 8.6)
 
 ### (TODO: Your README)
 

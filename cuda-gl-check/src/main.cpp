@@ -135,7 +135,7 @@ void initCUDA() {
     cudaGLSetGLDevice(0);
 
     // Clean up on program exit
-    atexit(cleanupCUDA);
+    //atexit(cleanupCUDA);
 }
 
 void initTextures() {
@@ -176,7 +176,8 @@ void runCUDA() {
 }
 
 void mainLoop() {
-    while (!glfwWindowShouldClose(m_window)) {
+    int frameCount = 0;
+    while (!glfwWindowShouldClose(m_window) && frameCount++ < 360) {
         glfwPollEvents();
         runCUDA();
 
@@ -190,6 +191,8 @@ void mainLoop() {
         glDrawElements(GL_TRIANGLES, 6,  GL_UNSIGNED_SHORT, 0);
         glfwSwapBuffers(m_window);
     }
+    
+    cleanupCUDA();
     glfwDestroyWindow(m_window);
     glfwTerminate();
 }

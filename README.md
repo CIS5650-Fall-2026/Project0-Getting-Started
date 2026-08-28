@@ -31,7 +31,9 @@ The CUDA-OpenGL compatibility check built and ran successfully.
 
 Nsight Visual Studio Edition successfully inspected CUDA threads, blocks, warps, and kernel variables.
 
-![Nsight CUDA debugging and Warp Info](./images/nsight-warp-info.png)
+<p align="center">
+  <img src="images/nsight-warp-info.png" alt="Nsight CUDA debugging and Warp Info" width="900">
+</p>
 
 ## Nsight Systems
 

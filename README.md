@@ -3,11 +3,15 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Yanfu Ou
+  * [LinkedIn](https://www.linkedin.com/in/yanfuou/), [personal website](), [twitter](), etc.
+* Tested on: Windows 11, AMD Ryzen 7 7840HS @ 2.3GHz, 64GB DDR4, RTX 5070 laptop GPU
 
-### (TODO: Your README)
+### Screenshots
 
 Include screenshots, analysis, etc. (Remember, this is public, so don't put
 anything here that you don't want to share with the world.)
+
+#### Sreenshot 1
+Part 2.1.2: Modify the CUDA Project and Take a Screenshot
+![Screenshot1](images/Screenshot1.png)

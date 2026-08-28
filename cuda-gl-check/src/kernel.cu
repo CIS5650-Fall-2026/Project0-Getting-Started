@@ -9,7 +9,7 @@
 
 #include <cstdio>
 #include <cuda_runtime_api.h>
-#include <device_launch_parameters.h>
+#include <cuda_runtime.h>
 #include "kernel.h"
 
 void checkCUDAError(const char *msg) {

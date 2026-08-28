@@ -46,6 +46,11 @@ bool init(int argc, char **argv) {
     // Window setup stuff
     glfwSetErrorCallback(errorCallback);
 
+    // i hate my laptop
+    #if defined(__linux__)
+    glfwInitHint(GLFW_PLATFORM, GLFW_PLATFORM_X11);
+    #endif
+
     if (!glfwInit()) {
         return false;
     }

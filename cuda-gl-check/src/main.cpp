@@ -173,8 +173,7 @@ void runCUDA() {
 }
 
 void mainLoop() {
-    int frameCount = 0;
-    while (!glfwWindowShouldClose(m_window) && frameCount++ < 360) {
+    while (!glfwWindowShouldClose(m_window)) {
         glfwPollEvents();
         runCUDA();
 

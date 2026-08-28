@@ -41,3 +41,11 @@ memory more heavily than compute. The launch used 2,500 blocks, 256 threads per 
 ![Nsight Compute summary](images/nsight-compute-summary.png)
 
 ![Nsight Compute details](images/nsight-compute-details.png)
+
+## WebGL
+
+![WebGL report](images/webgl-report.png)
+
+## WebGPU
+
+![WebGPU report](images/webgpu-report.png)

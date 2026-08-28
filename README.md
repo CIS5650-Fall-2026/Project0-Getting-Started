@@ -3,11 +3,26 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Demetrius Bosket
+  * (https://www.linkedin.com/in/bosketda/) 
+* Tested on: Windows 10, Ryzen 5 3600 @ 3.60 GHz 16 GB, GTX 1660 6GB (Personal)
 
-### (TODO: Your README)
+### Screenshots
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+* **<ins>Part 2.1.2: Modify the CUDA Project and Take a Screenshot<ins>**
+  ![](images/2-1-2.PNG)
+* **<ins>Part 2.1.4: Nsight Systems<ins>**
+   * **Analysis Summary** ![](images/2-1-4-analysis.PNG)
+   * **Timeline View**![](images/2-1-4-timeline-snip.PNG)
+* **<ins>Part 2.1.5: Nsight Compute<ins>**
+   * **Summary** ![](images/2-1-5-Summary.PNG)
+   * **Details**![](images/2-1-5-Details.PNG)
+
+* **<ins>Part 2.2: WebGL<ins>**
+   * **chrome:\\\\gpu** ![](images/2-2-chrom-gpu.PNG)
+   * **WebGL Report** ![](images/2-2-webgl-report.PNG)
+  
+* **<ins>Part 2.3: WebGPU<ins>**
+  * **WebGPU Report** ![](images/2-3-snip.PNG)
+  
+  

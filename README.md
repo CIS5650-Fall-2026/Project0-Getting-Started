@@ -5,7 +5,7 @@ Project 0 Getting Started
 
 * Luke (Hyuk Che) Kwon
   * [LinkedIn](https://www.linkedin.com/in/hyukchekwon/), [Personal Website](https://lukekwon98.github.io/)
-* Tested on: Windows 11, AMD Ryzen 5 5600X 6-Core Processor @ ~3.7GHz 16GB, GeForce RTX 3060 (Compute Capability 8.6)
+* Tested on: Windows 11, AMD Ryzen 5 5600X 6-Core Processor @ ~3.7GHz 16GB, Nvidia GeForce RTX 3060 (Compute Capability 8.6)
 
 ### Screenshot 1 (Part 2.1.2: Modify the CUDA Project and Take a Screenshot)
 

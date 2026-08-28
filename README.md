@@ -27,8 +27,11 @@ Nsight Systems Analysis Timeline:
 
 ### Screenshot 4 (Part 2.1.5: Nsight Compute)
 
-Nsight Compute:
+Nsight Compute Summary:
 ![](images/ss5.png)
+
+Nsight Compute Details:
+![](images/ss9.png)
 
 ### Screenshot 5 (Part 2.2: Project Instructions - WebGL)
 

@@ -1,13 +1,23 @@
-Project 0 Getting Started
-====================
+<div align="center">
 
-**University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
+# Project 0: Getting Started
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+**CIS 5650: GPU Programming and Architecture**
 
-### (TODO: Your README)
+**Faris Rafie Syahzani**
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+</div>
+
+## CUDA-OpenGL Check
+
+|                        |                                    |
+| :--------------------- | :--------------------------------- |
+| **System**             | Windows 11                         |
+| **GPU**                | NVIDIA GeForce RTX 4050 Laptop GPU |
+| **Compute Capability** | 8.9 (`SM 8.9`)                     |
+
+The CUDA-OpenGL compatibility check built and ran successfully.
+
+<p align="center">
+  <img src="images/GPU-Project-0-ScreenShot.png" alt="CUDA-OpenGL compatibility check" width="700">
+</p>

@@ -11,18 +11,24 @@ Project 0 Getting Started
 
 Include screenshots, analysis, etc. (Remember, this is public, so don't put
 anything here that you don't want to share with the world.)
+
+2.1.2
 ![2.1.2](images/Name.png)
 
+2.1.3
 ![2.1.3](images/Nsightdebugging.png)
 
+2.1.4
 ![2.1.4](images/NsightSysStats.png)
 
-![2.1.4](images/NsightSysStats.png)
-
+2.1.5 Compute Details
 ![2.1.5 Compute Details](images/NsightComputeDetails.png)
 
+2.1.5 Compute Summary
 ![2.1.5 Compute Summary](images/NsightComputeSummary.png)
 
+2.2
 ![2.2](images/WebGPU.png)
 
+2.3
 ![2.3](images/WebgpuProj.png)

@@ -5,14 +5,14 @@
 #include <cmath>
 #include <iostream>
 
-unsigned divup(unsigned size, unsigned div)
+unsigned int divup(unsigned int size, unsigned int div)
 {
     // TODO: implement a 1 line function to return the divup operation.
     // Note: You only need to use addition, subtraction, and division operations.
     return (size + div - 1) / div;
 }
 
-void clearHostAndDeviceArray(float *res, float *dev_res, unsigned size, const int value)
+void clearHostAndDeviceArray(float *res, float *dev_res, unsigned int size, const int value)
 {
     std::fill(res, res + size, value);
 
@@ -21,10 +21,10 @@ void clearHostAndDeviceArray(float *res, float *dev_res, unsigned size, const in
 }
 
 // Check errors
-bool compareReferenceAndResult(const float *ref, const float *res, unsigned size, float epsilon)
+bool compareReferenceAndResult(const float *ref, const float *res, unsigned int size, float epsilon)
 {
     bool passed = true;
-    for (unsigned i = 0; i < size; i++)
+    for (unsigned int i = 0; i < size; i++)
     {
         // LOOK: Check if floating point values are equal within an epsilon as returns can vary slightly between CPU and GPU
         if (std::fabs(res[i] - ref[i]) > epsilon)

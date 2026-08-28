@@ -6,14 +6,16 @@
 #include <iostream>
 #include <random>
 
-__global__ void saxpy(float* const z, const float* const x, const float* const y, const float a, const unsigned size)
+__global__ void saxpy(float* const z, const float* const x, const float* const y, const float a, const unsigned int size)
 {
     // TODO 9: Compute the global index for each thread.
-    unsigned idx = (blockIdx.x * blockDim.x) + threadIdx.x;
+    unsigned int idx = (blockIdx.x * blockDim.x) + threadIdx.x;
 
     // TODO 10: Check if idx is out of bounds. If yes, return.
     if (idx >= size)
+    {
         return;
+    }
 
     // TODO 11: Perform the SAXPY operation: z = a * x + y.
     z[idx] = (a * x[idx]) + y[idx];
@@ -23,8 +25,8 @@ int main(int argc, char *argv[])
 {
     // TODO 1: Set the size. Start with something simple like 64.
     // TODO Optional: Try out these sizes: 256, 1024, 2048, 14, 103, 1025, 3127
-    const unsigned size = 64;
-    const unsigned sizeInBytes = size * sizeof(float);
+    const unsigned int size = 64;
+    const unsigned int sizeInBytes = size * sizeof(float);
 
     // Host arrays.
     float* x = new float[size];
@@ -40,14 +42,14 @@ int main(int argc, char *argv[])
     std::uniform_real_distribution<float> dist(0.0, 1.0);
 
     // Fill matrix x and y, then a
-    for (unsigned i = 0; i < size; i++) {
+    for (unsigned int i = 0; i < size; i++) {
         x[i] = dist(mt);
         y[i] = dist(mt);
     }
     const float a = dist(mt);
 
     // Compute "gold" reference standard
-    for (unsigned i = 0; i < size; i++)
+    for (unsigned int i = 0; i < size; i++)
         z_gold[i] = a * x[i] + y[i];
 
     // Device arrays
@@ -74,10 +76,10 @@ int main(int argc, char *argv[])
     // TODO 4: Setup threads and blocks.
     // Start threadPerBlock as 128, then try out differnt configurations: 32, 64, 256, 512, 1024
     // Use divup to get the number of blocks to launch.
-    const unsigned threadsPerBlock = 128;
+    const unsigned int threadsPerBlock = 128;
 
     // TODO 5: Implement the divup function in common.cpp
-    const unsigned blocks = divup(size, threadsPerBlock);
+    const unsigned int blocks = divup(size, threadsPerBlock);
 
     // TODO 6: Launch the GPU kernel with blocks and threadPerBlock as launch configuration
     saxpy<<<blocks, threadsPerBlock>>>(d_z, d_x, d_y, a, size);

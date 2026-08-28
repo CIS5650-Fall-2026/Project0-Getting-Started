@@ -28,15 +28,15 @@ struct DIMS
  * Returns the number of parts.
  * Example, divup(10, 3) = 4
  */
-unsigned divup(unsigned size, unsigned div);
+unsigned int divup(unsigned int size, unsigned int div);
 
 /**
  * Function to set a host and device array to value (-1.0 as default).
  */
-void clearHostAndDeviceArray(float *res, float *dev_res, unsigned size, const int value = 0);
+void clearHostAndDeviceArray(float *res, float *dev_res, unsigned int size, const int value = 0);
 
 /**
  * Function to check a reference and result array, optionally within an epsilon.
  * Return true if results match. Otherwise return false.
  */
-bool compareReferenceAndResult(const float *ref, const float *res, unsigned size, float epsilon = 0.0f);
+bool compareReferenceAndResult(const float *ref, const float *res, unsigned int size, float epsilon = 0.0f);

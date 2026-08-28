@@ -8,22 +8,24 @@
 
 // TODO 10: Implement the matrix multiplication kernel
 __global__ void matrixMultiplicationNaive(float* const matrixP, const float* const matrixM, const float* const matrixN,
-                                          const unsigned rowsM, const unsigned colsN, const unsigned colsMrowsN)
+                                          const unsigned int rowsM, const unsigned int colsN, const unsigned int colsMrowsN)
 {
     // TODO 10a: Compute the P matrix global index for each thread along x and y dimentions.
     // Remember that each thread of the kernel computes the result of 1 unique element of P
-    unsigned colPN = (blockIdx.x * blockDim.x) + threadIdx.x;
-    unsigned rowPM = (blockIdx.y * blockDim.y) + threadIdx.y;
+    unsigned int colPN = (blockIdx.x * blockDim.x) + threadIdx.x;
+    unsigned int rowPM = (blockIdx.y * blockDim.y) + threadIdx.y;
 
     // TODO 10b: Check if px or py are out of bounds. If they are, return.
     if (colPN >= colsN || rowPM >= rowsM)
+    {
         return;
+    }
 
     // TODO 10c: Compute the dot product for the P element in each thread
     // This loop will be the same as the host loop
     float dot = 0.0;
 
-    for (unsigned k = 0; k < colsMrowsN; k++)
+    for (unsigned int k = 0; k < colsMrowsN; k++)
     {
         // Traverse the current row of M and the current column of N
         dot += matrixM[rowPM * colsMrowsN + k] * matrixN[k * colsN + colPN];
@@ -39,17 +41,17 @@ int main(int argc, char *argv[])
     // Then try large multiple-block square matrix like 64x64 up to 2048x2048.
     // Then try square, non-power-of-two like 15x15, 33x33, 67x67, 123x123, and 771x771
     // Then try rectangles with powers of two and then non-power-of-two.
-    const unsigned rowsM = 7771;
-    const unsigned colsMrowsN = 33;
-    const unsigned colsN = 2048;
+    const unsigned int rowsM = 7771;
+    const unsigned int colsMrowsN = 33;
+    const unsigned int colsN = 2048;
 
-    const unsigned sizeM = rowsM * colsMrowsN;
-    const unsigned sizeN = colsMrowsN * colsN;
-    const unsigned sizeP = rowsM * colsN;
+    const unsigned int sizeM = rowsM * colsMrowsN;
+    const unsigned int sizeN = colsMrowsN * colsN;
+    const unsigned int sizeP = rowsM * colsN;
 
-    const unsigned sizeMBytes = sizeM * sizeof(float);
-    const unsigned sizeNBytes = sizeN * sizeof(float);
-    const unsigned sizePBytes = sizeP * sizeof(float);
+    const unsigned int sizeMBytes = sizeM * sizeof(float);
+    const unsigned int sizeNBytes = sizeN * sizeof(float);
+    const unsigned int sizePBytes = sizeP * sizeof(float);
 
     // TODO 2: Allocate host 1D arrays for:
     // matrixM[rowsM, colsMrowsN]
@@ -67,21 +69,21 @@ int main(int argc, char *argv[])
     std::uniform_real_distribution<float> dist(0.0, 1.0);
 
     // Fill matrix M on host
-    for (unsigned i = 0; i < sizeM; i++)
+    for (unsigned int i = 0; i < sizeM; i++)
         matrixM[i] = dist(mt);
 
     // Fill matrix N on host
-    for (unsigned i = 0; i < sizeN; i++)
+    for (unsigned int i = 0; i < sizeN; i++)
         matrixN[i] = dist(mt);
 
     // TODO 3: Compute "gold" reference standard
-    for (unsigned rowM = 0; rowM < rowsM; rowM++)
+    for (unsigned int rowM = 0; rowM < rowsM; rowM++)
     {
-        for (unsigned colN = 0; colN < colsN; colN++)
+        for (unsigned int colN = 0; colN < colsN; colN++)
         {
             float dot = 0.0f;
 
-            for (unsigned k = 0; k < colsMrowsN; k++)
+            for (unsigned int k = 0; k < colsMrowsN; k++)
             {
                 // Traverse the current row of M and the current column of N
                 dot += matrixM[rowM * colsMrowsN + k] * matrixN[k * colsN + colN];
@@ -116,8 +118,8 @@ int main(int argc, char *argv[])
     // TODO 6: Assign a 2D distribution of BS_X x BS_Y x 1 CUDA threads within
     // Calculate number of blocks along X and Y in a 2D CUDA "grid" using divup
     // HINT: The shape of matrices has no impact on launch configuaration
-    const unsigned BS_X = 16;
-    const unsigned BS_Y = 16;
+    const unsigned int BS_X = 16;
+    const unsigned int BS_Y = 16;
     DIMS dims;
     dims.dimBlock = dim3(BS_X, BS_Y, 1);
     dims.dimGrid = dim3(divup(colsN, dims.dimBlock.x), divup(rowsM, dims.dimBlock.y), 1);

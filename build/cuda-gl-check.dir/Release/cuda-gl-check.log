@@ -1,0 +1,120 @@
+﻿  Building Custom Rule D:/UPennCGGT/CIS_5650_GpuProgrammingAndArchitecture/Project0/Project0-Getting-Started/cuda-gl-check/CMakeLists.txt
+  Compiling CUDA source file ..\cuda-gl-check\src\kernel.cu...
+  
+  D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\build>"D:\CUDA\bin\nvcc.exe"  --use-local-env -ccbin "D:\Microsoft\VS2022\VS2022\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64" -x cu   -I"D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\external\include" -ID:\CUDA\include     --keep-dir cuda-gl-check\x64\Release  -maxrregcount=0     --machine 64 --compile -cudart static -arch=native -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -DGLEW_STATIC -D"CMAKE_INTDIR=\"Release\"" -D_MBCS -DWIN32 -D_WINDOWS -DNDEBUG -DGLEW_STATIC -D"CMAKE_INTDIR=\"Release\"" -Xcompiler "/EHsc /W1 /nologo /O2 /FS   /MD /GR" -Xcompiler "/Fdcuda-gl-check.dir\Release\vc143.pdb" -o cuda-gl-check.dir\Release\kernel.obj "D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\src\kernel.cu" 
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda.h(24527): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda.h(25063): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda.h(26748): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:\CUDA\include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda_runtime_api.h(13711): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda_runtime_api.h(14214): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda.h(24527): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda.h(25063): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+D:/CUDA/include\cuda.h(26748): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  kernel.cu
+  tmpxft_00002658_00000000-8_kernel.cudafe1.cpp
+  glslUtility.cpp
+  main.cpp
+  Generating Code...
+D:\CUDA\include\cuda_runtime_api.h(13711,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+D:\CUDA\include\cuda_runtime_api.h(14214,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+D:\CUDA\include\cuda_runtime_api.h(13711,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+D:\CUDA\include\cuda_runtime_api.h(14214,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+D:\CUDA\include\cuda.h(24527,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+D:\CUDA\include\cuda.h(25063,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+D:\CUDA\include\cuda.h(26748,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  (compiling source file '../cuda-gl-check/src/main.cpp')
+  
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  cuda-gl-check.vcxproj -> D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\build\bin\Release\cuda-gl-check.exe

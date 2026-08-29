@@ -3,11 +3,36 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Ryan Morris
+  * [LinkedIn](linkedin.com/in/r19)
+* Tested on: CETS Virtual Machine
 
-### (TODO: Your README)
+### Screenshots
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+## Part 2.1.1 - 2.1.2
+
+![](images/image4.png)
+
+## Part 2.1.3 Debugger
+
+![](images/image5.png)
+
+## Part 2.1.4 Nsight Systems
+
+* Note: Struggled to get this to work on CETS virtual desktop, don't have admin privileges
+
+![](images/image6.png)
+
+## Part 2.1.5
+
+* Note: Run into similar issue as #2
+![](images/image1.png)
+
+## WebGL Report
+
+![](images/image7.png)
+
+## WebGPU Report
+
+![](images/image2.png)
+

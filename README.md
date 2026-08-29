@@ -3,7 +3,7 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-*Amogh Amrit Mohanty
+* Amogh Amrit Mohanty
   * [LinkedIn](https://www.linkedin.com/in/amoghamritmohanty/)
 
 * Tested on: Windows 11, AMD ryzen 7 5800h @ 3.2GHz 22GB, RTX 3080M 8389MB (Personal Laptop), CUDA compute Capability 8.6

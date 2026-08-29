@@ -5,7 +5,7 @@ Project 0 Getting Started
 
 * Yichen Huang
     - [LinkedIn](https://www.linkedin.com/in/yichen-huang-970b582bb/), [personal website](https://as7tesia.com/)
-* Tested on: Windows 11, AMD Ryzen 5950X @ 4.3GHz 64GB, RTX 3090 24GB (personal computer)
+* Tested on: Windows 11, AMD Ryzen 5950X @ 4.3GHz 64GB, RTX 3090 24GB
 ## Part 2.1.2: CUDA GL Check
 
 ![](images/Part2.1.2.png)

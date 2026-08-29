@@ -7,6 +7,8 @@ Project 0 Getting Started
   * [LinkedIn](https://www.linkedin.com/in/yanfuou/)
 * Tested on: Ubuntu 24.04.4 LTS, AMD Ryzen 7 7840HS @ 2.3GHz, 64GB DDR4, RTX 5070 laptop GPU(Personal)
 
+GPU Compute Compute Capability: `12.0`
+
 ### Screenshots
 
 Include screenshots, analysis, etc. (Remember, this is public, so don't put
@@ -41,3 +43,8 @@ Part 2.2: Project Instructions - WebGL
 ### Screenshot 7
 Part 2.3: Project Instructions - WebGPU
 ![Screenshot1](images/Screenshot7-WebGPU.png)
+
+### Screenshot 8
+Part 2.1.3: Nsight Debugging
+![Screenshot1](images/Screenshot8-Nsight-debug.png)
+

@@ -5,8 +5,34 @@ Project 0 Getting Started
 
 * Ryan Morris
   * [LinkedIn](linkedin.com/in/r19)
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Tested on: CETS Virtual Machine
 
 ### Screenshots
 
-## 
+## Part 2.1.1 - 2.1.2
+
+![](images/image4.png)
+
+## Part 2.1.3 Debugger
+
+![](images/image5.png)
+
+## Part 2.1.4 Nsight Systems
+
+* Note: Struggled to get this to work on CETS virtual desktop, don't have admin privileges
+
+![](images/image6.png)
+
+## Part 2.1.5
+
+* Note: Run into similar issue as #2
+![](images/image1.png)
+
+## WebGL Report
+
+![](images/image7.png)
+
+## WebGPU Report
+
+![](images/image2.png)
+

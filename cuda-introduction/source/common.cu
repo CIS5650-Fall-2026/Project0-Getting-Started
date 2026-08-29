@@ -7,9 +7,8 @@
 
 unsigned divup(unsigned size, unsigned div)
 {
-    // TODO: implement a 1 line function to return the divup operation.
-    // Note: You only need to use addition, subtraction, and division operations.
-    return 0;
+    unsigned res = (size + div - 1) / div;
+    return res;
 }
 
 void clearHostAndDeviceArray(float *res, float *dev_res, unsigned size, const int value)

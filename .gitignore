@@ -1,0 +1,7 @@
+# CMake build output
+**/build/
+
+# Visual Studio user files
+.vs/
+*.suo
+*.user

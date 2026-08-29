@@ -22,6 +22,14 @@ Project 0 Getting Started
 
 ![](images/nsight_system_analysis_summary.png)
 
+## Part 2.1.5: Nsight Compute
+
+
+![](images/nsight_compute_1.png)
+
+
+![](images/nsight_compute_2.png)
+
 ## Part 2.2: WebGL
 
 ![](images/webgl2_support.png)
@@ -31,11 +39,3 @@ Project 0 Getting Started
 ## Part 2.3: WebGPU
 
 ![](images/webgpu.png)
-
-## Part 2.1.5: Nsight Compute
-
-
-![](images/nsight_compute_1.png)
-
-
-![](images/nsight_compute_2.png)

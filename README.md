@@ -3,11 +3,27 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Jimin Choi
+  * [LinkedIn](https://linkedin.com/in/jiminchoi4) | [Personal Website](https://jiminchoi.com/) | [X](https://x.com/saordoe)
+* Tested on: Windows 11 Education, i9-12900F @ 2.40 GHz 64GB, NVIDIA GeForce RTX 3090 24GB (Lab Computer)
+* GPU Compute Compatibility: 8.6
 
-### (TODO: Your README)
+### Screenshots / Analysis
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+#### Modified CUDA Project
+![modified cuda project](images/modified-cuda.png)
+
+#### NSight Debugging Support
+![debugging](images/nsight-debugging.png)
+
+#### NSight Systems Support
+![systems1](images/nsight-systems-1.png)
+![systems2](images/nsight-systems-2.png)
+
+#### NSight Compute Support
+![compute1](images/nsight-compute-1.png)
+![compute2](images/nsight-compute-2.png)
+
+#### WebGL/WebGPU Support
+![webgl](images/webgl-support.png)
+![webgpu](images/webgpu-support.png)

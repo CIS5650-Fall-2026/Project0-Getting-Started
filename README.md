@@ -2,12 +2,15 @@ Project 0 Getting Started
 ====================
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
+* Nikita Lopatenko
+* Tested on: Windows 11, i7-13620H, 32GB, RTX 4070 Laptop 8GB (personal laptop)
+* GPU Compute Capability: SM 8.9
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+![](images/cudaGlCheck.jpg)
+![](images/NsightDebug.jpg)
+![](images/NsightSystems.jpg)
+![](images/NsightCompute.jpg)
+![](images/webGL.jpg)
+![](images/webGPU.jpg)
 
-### (TODO: Your README)
-
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+CMake note: modified cuda-gl-check/CMakeLists.txt for Windows CUDA includes and sm_89.

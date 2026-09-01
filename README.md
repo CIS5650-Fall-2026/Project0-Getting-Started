@@ -1,13 +1,26 @@
-Project 0 Getting Started
-====================
+# Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Jacob Mollot
 
-### (TODO: Your README)
+  * [LinkedIn](www.linkedin.com/in/jacob-mollot-840129182), [Social Media](https://www.instagram.com/come0ndeath27), [Youtube](https://youtu.be/QC5NqphEY24?si=FwLU1xXCVy8uT3Yv), etc.
+* Tested on Person Computer:
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+  * Windows 11
+  * AMD Ryzen 9 7950X 16-core Processor @ 4.50 GHz
+  * 128 GB RAM @ 3600 MT/s
+  * NVIDIA GeForce RTX 4090 (24GB), cc: 8.9
+
+### 
+
+* Images
+
+![Nsight Compute Details](images/nsight_compute_details.png)
+![Nsight Compute Summary](images/nsight_compute_summary.png)
+![Nsight Systems](images/Nsight_Systems.png)
+![Part 2.1.2 Screenshot](images/Part_2_1_2_Screenshot.png)
+![Warp Info](images/Warp_info.png)
+![WebGL Support Verified](images/webGL_support_verified.png)
+![WebGPU Support Verified](images/webGPU_support_verified.png)
+

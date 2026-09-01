@@ -1,13 +1,34 @@
 Project 0 Getting Started
-====================
+=========================
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Yunzhe Deng
+  * [LinkedIn](https://www.linkedin.com/in/yunzhedeng), [personal website](https://yunzhedeng.com)
+* Tested on:  Windows 11, Intel Core i7-10750H @ 2.60GHz, 16 GB RAM, NVIDIA GeForce RTX 2060 (Personal Computer)
 
-### (TODO: Your README)
+### README
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+**cuda-gl-check**
+![](images/2-1-2-2.png)
+
+**nsight-debug.png**
+![](images/2-1-3-13.png)
+
+**nsight-systems-timeline.png**
+![](images/2-1-4-timeline.png)
+
+**nsight-systems-summary.png**
+![](images/2-1-4-analysis.png)
+
+**nsight-compute-summary.png**
+![](images/2-1-5-summary.png)
+
+**nsight-compute-details.png**
+![](images/2-1-5-details.png)
+
+**webgl.png**
+![](images/2-2.png)
+
+**webgpu.png**
+![](images/2-3.png)

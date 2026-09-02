@@ -3,11 +3,15 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Sizhe Liu
+  * [LinkedIn](https://www.linkedin.com/in/sizhe-liu-2726492b6/), [personal website](https://github.com/JamesLiu12).
+* Tested on: Windows 11 Pro, i9-12900H @ 2.50GHz 32GB, RTX 3080 Ti Laptop GPU 16GB (Personal Computer)
 
-### (TODO: Your README)
-
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+![](images/screenshot_1.png)
+![](images/screenshot_2.png)
+![](images/screenshot_3.png)
+![](images/screenshot_4.png)
+![](images/screenshot_5.png)
+![](images/screenshot_6.png)
+![](images/screenshot_7.png)
+![](images/screenshot_8.png)

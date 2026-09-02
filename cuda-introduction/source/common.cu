@@ -7,17 +7,16 @@
 
 unsigned divup(unsigned size, unsigned div)
 {
-    // TODO: implement a 1 line function to return the divup operation.
     // Note: You only need to use addition, subtraction, and division operations.
-    return 0;
+    return (size + div - 1) / div;
 }
 
-void clearHostAndDeviceArray(float *res, float *dev_res, unsigned size, const int value)
+void clearHostAndDeviceArray(float *res, float *dev_res, unsigned size)
 {
-    std::fill(res, res + size, value);
+    std::fill(res, res + size, 0);
 
     // LOOK: See how we fill the array with the same number to clear it.
-    CUDA(cudaMemset(dev_res, value, size * sizeof(float)));
+    CUDA(cudaMemset(dev_res, 0, size * sizeof(float)));
 }
 
 // Check errors

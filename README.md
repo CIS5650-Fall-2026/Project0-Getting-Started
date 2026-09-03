@@ -13,11 +13,11 @@ Project 0 Getting Started
 
 ### CUDA GL Check
 
-![](images/part2.1.2.png)
+![](images/part2.1.2GLCheck.png)
 
 ### Nsight CUDA Debugger
 
-![](images/part2.1.3.png)
+![](images/part2.1.3Debugger.png)
 
 ### Nsight Systems
 

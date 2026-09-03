@@ -1,0 +1,10 @@
+^D:\UPENNCGGT\CIS_5650_GPUPROGRAMMINGANDARCHITECTURE\PROJECT0\PROJECT0-GETTING-STARTED\CUDA-GL-CHECK\CMAKELISTS.TXT
+setlocal
+D:\CMake\033108\bin\cmake.exe -SD:/UPennCGGT/CIS_5650_GpuProgrammingAndArchitecture/Project0/Project0-Getting-Started/cuda-gl-check -BD:/UPennCGGT/CIS_5650_GpuProgrammingAndArchitecture/Project0/Project0-Getting-Started/build --check-stamp-file D:/UPennCGGT/CIS_5650_GpuProgrammingAndArchitecture/Project0/Project0-Getting-Started/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

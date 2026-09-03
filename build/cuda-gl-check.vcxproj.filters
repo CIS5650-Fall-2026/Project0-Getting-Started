@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\src\glslUtility.cpp">
+      <Filter>Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\src\main.cpp">
+      <Filter>Sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\src\glslUtility.hpp">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\src\kernel.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\src\main.hpp">
+      <Filter>Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CudaCompile Include="..\cuda-gl-check\src\kernel.cu">
+      <Filter>Sources</Filter>
+    </CudaCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\UPennCGGT\CIS_5650_GpuProgrammingAndArchitecture\Project0\Project0-Getting-Started\cuda-gl-check\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Headers">
+      <UniqueIdentifier>{17D7C6DF-98F9-3FA9-A70E-2F139E1B69A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources">
+      <UniqueIdentifier>{C98845F1-62E0-3B62-AA93-20B450835977}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

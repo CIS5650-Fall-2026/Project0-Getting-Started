@@ -54,7 +54,7 @@ int main(int argc, char *argv[])
     float *d_x, *d_y, *d_z;
 
     // TODO 2: Allocate memory on the device. Fill in the blanks for d_x, then do the same commands for d_y and d_z.
-    CUDA(cudaMalloc((void **)& d_x, sizeInBytes));
+    CUDA(cudaMalloc((void**)&d_x, sizeInBytes));
     CUDA(cudaMalloc((void**)&d_y, sizeInBytes));
     CUDA(cudaMalloc((void**)&d_z, sizeInBytes));
 

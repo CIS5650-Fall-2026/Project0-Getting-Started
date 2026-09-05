@@ -14,3 +14,25 @@ Compute Capability 12.0
 #### CUDA GL Check
 
 ![CUDA GL Check running](images/cuda-gl-check.png)
+
+#### Nsight Systems
+
+![Nsight Systems analysis summary](images/nsight-systems-summary.png)
+
+![Nsight Systems timeline](images/nsight-systems.png)
+
+#### Nsight Compute
+
+![Nsight Compute kernel profile](images/nsight-compute.png)
+
+#### WebGL
+
+`chrome://gpu` showing WebGL hardware accelerated.
+
+![chrome://gpu](images/chrome-gpu.png)
+
+#### WebGPU
+
+`webgpureport.org` showing the RTX 5080 as the high-performance adapter.
+
+![WebGPU Report](images/webgpu-report.png)

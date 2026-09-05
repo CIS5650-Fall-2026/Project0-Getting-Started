@@ -557,3 +557,8 @@ xcuserdata
 *.xccheckout
 *.moved-aside
 *.xcuserstate
+
+# CMake user presets (machine-specific compiler paths)
+CMakeUserPresets.json
+CMakePresets.json
+.vscode/

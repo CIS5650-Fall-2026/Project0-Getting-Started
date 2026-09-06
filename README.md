@@ -1,13 +1,30 @@
-Project 0 Getting Started
-====================
+# Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Zirui Liu
+* Tested on: Windows 10, NVIDIA GeForce RTX 3060 Laptop GPU, Compute Capability 8.6 (personal computer)
 
-### (TODO: Your README)
+## CUDA GL Check
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+![CUDA GL Check](images/2.1.2.png)
+
+## Nsight Debugger
+
+![Nsight Debugger](images/2.1.3.png)
+
+## Nsight Systems
+
+![Nsight Systems](images/2.1.4.png)
+
+## Nsight Compute
+
+![Nsight Compute Summary](images/2.1.5.png)
+
+## WebGL
+
+![WebGL](images/2.2.png)
+
+## WebGPU
+
+![WebGPU](images/2.3.png)

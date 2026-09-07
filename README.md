@@ -3,11 +3,25 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Alice Liu
+* Tested on: Windows 11, AMD Ryzen 5 7640HS @ 4.30GHz 16GB, RTX 4060 Laptop GPU 8GB (Personal Laptop)
+* The Compute Capability of my GPU is 8.9
 
-### (TODO: Your README)
+### CUDA GL Check: 
+![](images/name.png)
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+### Warp Info
+![](images/auto_warp_info.png)
+
+### Nsight Systems
+![](images/nsight_systems.png)
+
+### Nsight Compute
+![](images/nsight_compute_details.png)
+![](images/nsight_compute_summary.png)
+
+### WebGL
+![](images/webgl.png)
+
+### WebGPU
+![](images/webgpu.png)

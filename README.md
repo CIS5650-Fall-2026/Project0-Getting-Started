@@ -3,11 +3,26 @@ Project 0 Getting Started
 
 **University of Pennsylvania, CIS 5650: GPU Programming and Architecture, Project 0**
 
-* (TODO) YOUR NAME HERE
-  * (TODO) [LinkedIn](), [personal website](), [twitter](), etc.
-* Tested on: (TODO) Windows 22, i7-2222 @ 2.22GHz 22GB, GTX 222 222MB (Moore 2222 Lab)
+* Daniel Price
+  * [LinkedIn](https://www.linkedin.com/in/daniel-d-price/)
+* Tested on: Windows 11, AMD Ryzen 9 7950X @ 4.50GHz 64GB, NVIDIA GeForce RTX 4070 12.0GB
 
-### (TODO: Your README)
+## CUDA GL Check
 
-Include screenshots, analysis, etc. (Remember, this is public, so don't put
-anything here that you don't want to share with the world.)
+Compute Compatability: 8.9
+
+### 2.1.2
+![2.1.2](images/0-cuda-gl-check-2.1.2.png)
+
+### 2.1.3
+![2.1.3](images/1-cuda-gl-check-2.1.3.png)
+
+### 2.1.4
+![2.1.4](images/2-cuda-gl-check-2.1.4.png)
+![2.1.4](images/3-cuda-gl-check-2.1.4.png)
+
+### 2.2
+![2.2](images/4-cuda-gl-check-2.2.png)
+
+### 2.3
+![2.3](images/5-cuda-gl-check-2.3.png)
